@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Резюме — Крайнов Данило</title>
+  <!-- Підключення шрифту Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Зовнішній файл стилів -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!--
+    Головна структурна сітка: header + aside + main + footer.
+    Використовуємо семантичні теги та адаптивну верстку (CSS Grid/Flex).
+  -->
+  <div class="page-wrap">
+    <header class="site-header" role="banner">
+      <!-- Навігація по сторінці (можна розширити в майбутньому) -->
+      <nav class="site-nav" aria-label="Головна навігація">
+        <a class="brand" href="#" aria-label="На головну">CV</a>
+        <ul class="nav-list">
+          <li><a href="#about">Про мене</a></li>
+          <li><a href="#experience">Досвід</a></li>
+          <li><a href="#education">Освіта</a></li>
+          <li><a href="#skills">Навички</a></li>
+          <li><a href="#contacts">Контакти</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="frame">
+      <!-- Бокова панель з персональною інформацією -->
+      <aside class="sidebar" aria-labelledby="sidebar-title">
+        <h2 id="sidebar-title" class="visually-hidden">Особисті дані</h2>
+
+        <!-- Фото/Аватар -->
+        <figure class="avatar">
+          <img src="assets/avatar.svg" alt="Аватар користувача" width="96" height="96" />
+          <figcaption class="sr-only">Крайнов Данило — Front-end розробник</figcaption>
+        </figure>
+
+        <section id="contacts" class="card">
+          <h3 class="section-title">Контакти</h3>
+          <dl class="kv">
+            <dt>Ім’я</dt><dd>Крайнов Данило</dd>
+            <dt>Роль</dt><dd>Front-end developer</dd>
+            <dt>Телефон</dt><dd><a href="tel:+380672542244">+38 (067) 254-22-44</a></dd>
+            <dt>Email</dt><dd><a href="mailto:danilo@example.com">danilo@example.com</a></dd>
+            <dt>Місто</dt><dd>Київ, Україна</dd>
+          </dl>
+        </section>
+
+        <section class="card">
+          <h3 class="section-title">Мови</h3>
+          <ul class="list">
+            <li class="lang"><span>Українська</span><progress max="100" value="95" aria-label="Українська 95 відсотків"></progress></li>
+            <li class="lang"><span>Англійська</span><progress max="100" value="70" aria-label="Англійська 70 відсотків"></progress></li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h3 class="section-title">Інтереси</h3>
+          <ul class="chips" aria-label="Список інтересів">
+            <li>UI/UX</li><li>React</li><li>TypeScript</li><li>Open Source</li>
+          </ul>
+        </section>
+      </aside>
+
+      <!-- Основний контент резюме -->
+      <main class="content" role="main">
+        <!-- Коротке резюме -->
+        <section id="about" class="intro card">
+          <h2 class="h2">Про мене</h2>
+          <p>
+            Front-end розробник, спеціалізуюся на адаптивних інтерфейсах, доступності (WCAG)
+            та продуктивності. Працюю з React + TypeScript, маю досвід інтеграцій REST/GraphQL,
+            дизайн-систем і Figma-to-HTML. Орієнтуюся на чистий код і UX.
+          </p>
+        </section>
+
+        <!-- Досвід роботи: статті (article) як окремі позиції -->
+        <section id="experience">
+          <h2 class="h2">Досвід роботи</h2>
+
+          <article class="job card">
+            <header class="job-head">
+              <h3 class="job-title">Front-end developer — <em>SkyApps</em></h3>
+              <time class="job-time" datetime="2025-09">вересень 2025 — теперішній час</time>
+            </header>
+            <p>Розробка SPA, підтримка дизайн-системи, CI/CD, оптимізація продуктивності.</p>
+            <ul>
+              <li>Міграція на React + TypeScript, зменшення bundle на 32%.</li>
+              <li>Компоненти з фокусом на доступність (WCAG 2.1 AA).</li>
+            </ul>
+          </article>
+
+          <article class="job card">
+            <header class="job-head">
+              <h3 class="job-title">Front-end developer — <em>NovaTech</em></h3>
+              <time class="job-time" datetime="2023">2023 — 2025</time>
+            </header>
+            <p>Робота з дизайн-системою, покращення Lighthouse до 90+.</p>
+            <ul>
+              <li>SSR/CSR гібрид — кращі TTFB та LCP.</li>
+              <li>Storybook + візуальні тести, стабільні релізи.</li>
+            </ul>
+          </article>
+
+          <article class="job card">
+            <header class="job-head">
+              <h3 class="job-title">Front-end developer — <em>Freelance</em></h3>
+              <time class="job-time" datetime="2021">2021 — 2023</time>
+            </header>
+            <p>Лендінги, інтерактиви, анімації, інтеграції з API.</p>
+          </article>
+        </section>
+
+        <!-- Освіта + Курси у дві колонки -->
+        <section id="education" class="grid-two">
+          <div class="card">
+            <h2 class="h2">Освіта</h2>
+            <p><strong>Бакалавр, Комп’ютерні науки</strong><br>
+              Київський університет, 2021—2025
+            </p>
+          </div>
+          <div class="card">
+            <h2 class="h2">Курси</h2>
+            <ul>
+              <li>Front-end (HTML, CSS, JS, React)</li>
+              <li>TypeScript, Git, Figma</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Навички -->
+        <section id="skills" class="card">
+          <h2 class="h2">Навички</h2>
+          <ul class="skills">
+            <li>HTML5, CSS3 (Grid/Flex), SASS</li>
+            <li>JavaScript (ES202x), TypeScript</li>
+            <li>React, Vite, Zustand</li>
+            <li>REST, GraphQL, Axios/Fetch</li>
+            <li>Figma, дизайн-системи, a11y</li>
+            <li>Git, GitHub Actions</li>
+          </ul>
+        </section>
+
+        <!-- Досягнення + Хобі -->
+        <section class="grid-two">
+          <div class="card">
+            <h2 class="h2">Досягнення</h2>
+            <ul>
+              <li>Перемога у внутрішньому хакатоні (UI Performance).</li>
+              <li>Автоматизація збірки компонентів (генератор).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h2 class="h2">Хобі</h2>
+            <p>Фотографія, плавання, велосипед, подорожі.</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="site-footer" role="contentinfo">
+      <small>© 2025 Данило Крайнов </small>
+    </footer>
+  </div>
+</body>
+</html>
